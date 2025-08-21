@@ -53,23 +53,18 @@ This app replicates the **PopX design** with pages for Welcome, Register, Login,
 ---
 
 ##  how to Start the Project
-
-1. **Clone the repository**
-   git clone https://github.com/your-username/popx-multipage.git
-   cd popx-multipage
-Install dependencies
-
+Install dependencies->
 npm install
 (Make sure you have Node.js v16+ installed)
 
-Run the development server
+Run the development server->
 npm run dev
 
-The project will start on:
+The project will start on:->
 http://localhost:5173
 
-Build for production
+Build for production->
 npm run build
 
-Preview production buil
+Preview production build->
 npm run preview
