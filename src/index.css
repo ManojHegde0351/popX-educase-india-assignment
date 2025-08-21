@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Make app fill height */
+html, body, #root { height: 100%; }
+
+/* Global body font (Rubik Medium by default) */
+body {
+  @apply font-sans font-medium text-gray-900;
+  background-color: #F7F8F9;
+}
+
+/* ===========================
+   TYPOGRAPHY STYLES (Rubik)
+   =========================== */
+
+/* Headings */
+.text-heading-xl {
+  @apply font-sans font-medium text-[28px] leading-[36px] text-[#1D2226];
+}
+.text-heading-lg {
+  @apply font-sans font-normal text-[18px] leading-[26px] text-[#1D2226];
+}
+
+/* Body text */
+.text-body-md {
+  @apply font-sans font-normal text-[18px] leading-[22px] text-[#1D2226];
+}
+.text-body-sm {
+  @apply font-sans font-normal text-[18px] leading-[17px] text-[#919191];
+}
+.text-body-error {
+  @apply font-sans font-normal text-[13px] leading-[17px] text-[#D04A3D];
+}
+
+/* Buttons */
+.text-button {
+  @apply font-sans font-medium text-[16px] leading-[17px] text-white;
+}
